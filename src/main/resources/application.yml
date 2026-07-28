@@ -1,0 +1,19 @@
+server:
+  port: 8081
+jwt:
+  secret: M0r3uKNJNhbn5EdH/og19iRC0e6XqZ6FxlRscd1Fnum9hx/8CbvR2NGzmOlNOG4tge4BswePDbUWwpuz8alpng==
+  expiration-ms: 86400000
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/itsm
+    username: postgres
+    password: postgres123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
